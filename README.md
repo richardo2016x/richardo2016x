@@ -18,12 +18,10 @@ I push JavaScript performance to its limits through architecture, and bring in C
 
 ## Main contributions in Rabby
 
-- Shipped and maintained core **approval & signing** experiences in Rabby Mobile — SignTx, typed data, Safe nested signing, hardware-wallet flows — and hardened approval modal dismissal and lifecycle.
-- Drove the **2024 theme & bottom-sheet migration**, rebuilt the **Dev Kits** with in-sheet subpages, and added the non-production network proxy rules panel and hardware-wallet test flows.
-- Improved **cold start**: neutral app-entry readiness signals, empty-wallet startup and create-wallet preparation, Entry Freeze / loadable screen modules.
-- Reduced runtime jank: Home Perps position bootstrap, Ongoing derived-data caching, chain selector mount cost, native browser-tab thumbnails and resvg rasterization experiments.
-- Stabilized the **RN platform**: React Native 0.82 + MMKV 4 on Reanimated 3, root-caused RNGH shared-gesture residue and shipped a defensive guard.
-- Built developer tooling & automation: biz-mock deep links, screen registry harness, floating diagnostics / perf panels and QA regression packages.
+- Built the Rabby Mobile project foundation from the ground up — application runtime, architecture, and the full CI/CD and release tooling.
+- Owned core wallet runtime areas: approval & signing flows, keychain/keyring security, multi-chain asset data, dapp browser, WalletConnect, swaps & bridges, Perps and hardware wallets.
+- Led platform modernization and performance work across React Native upgrades, startup, Home/Ongoing rendering and gesture / bottom-sheet interaction.
+- Established developer tooling and quality infrastructure: dev kits, diagnostics, test automation, packaging and release workflows.
 
 ## Open to work
 
