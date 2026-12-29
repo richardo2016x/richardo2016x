@@ -18,7 +18,7 @@ I push JavaScript performance to its limits through architecture, and bring in C
 
 ## Main contributions in Rabby
 
-- Built the Rabby Mobile project foundation from the ground up — application runtime, architecture, and the full CI/CD and release tooling.
+- Built the Rabby Mobile and Rabby Desktop applications from the ground up — application runtime, architecture, and the full CI/CD and release tooling. (Rabby Desktop is currently paused/unmaintained.)
 - Owned core wallet runtime areas: approval & signing flows, keychain/keyring security, multi-chain asset data, dapp browser, WalletConnect, swaps & bridges, Perps and hardware wallets.
 - Led platform modernization and performance work across React Native upgrades, startup, Home/Ongoing rendering and gesture / bottom-sheet interaction.
 - Established developer tooling and quality infrastructure: dev kits, diagnostics, test automation, packaging and release workflows.
@@ -30,4 +30,4 @@ If you have a role or just want to chat, leave a message in [Issues](https://git
 
 ## Links
 
-[Blog](https://js.chenlei.me/) · [GitHub](https://github.com/richardo2016) · [Rabby Mobile](https://github.com/RabbyHub/rabby-mobile)
+[Blog](https://js.chenlei.me/) · [GitHub](https://github.com/richardo2016) · [Rabby Mobile](https://github.com/RabbyHub/rabby-mobile) · [Rabby Desktop](https://github.com/RabbyHub/RabbyDesktop)
